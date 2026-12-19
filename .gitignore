@@ -1,0 +1,5 @@
+Restful-Booker-Environment.json
+newman/*.html
+.env
+.env.*
+node_modules/
